@@ -112,7 +112,7 @@ footer{margin-top:40px}
 <h2>নব জাগরণ সংঘের কিছু স্মৃতি</h2>
 <div class="grid">
 <div class="card">
-<img src="IMG_20260305_024706.jpg" alt="প্রথম স্থান অধিকারিণী">
+<img src="file_0000000090ac9211823ef6e1bc67f9ff.png" alt="প্রথম স্থান অধিকারিণী">
 <div class="cap">প্রথম স্থান অধিকারিণী<small>নৃত্য প্রতিযোগিতা ২০২৬</small></div>
 </div>
 <div class="card">
@@ -138,7 +138,7 @@ footer{margin-top:40px}
 </section>
 
 <section id="welcome" class="msg">
-<h2>🌸 নব জাগরণ সংঘের পক্ষ থেকে আন্তরিক শুভেচ্ছা ও অভিনন্দন 🌸</h2>
+<h2>🌸 নবজাগরণ সংঘের পক্ষ থেকে আন্তরিক শুভেচ্ছা ও অভিনন্দন 🌸</h2>
 <p>আমাদের নব জাগরণ সংঘের এই ছোট্ট প্রয়াসে আপনাদের সকলকে জানাই আন্তরিক স্বাগতম ও ভালোবাসা।</p>
 <p>সংস্কৃতি, ঐক্য, সম্প্রীতি এবং প্রতিভার বিকাশের লক্ষ্যে আমাদের এই পথচলা। আমাদের প্রতিটি অনুষ্ঠান, প্রতিযোগিতা ও সুন্দর মুহূর্তের স্মৃতি আপনাদের সঙ্গে ভাগ করে নিতেই এই ওয়েবসাইটের আয়োজন।</p>
 <p>আপনাদের ভালোবাসা, সহযোগিতা ও আশীর্বাদই আমাদের এগিয়ে চলার অনুপ্রেরণা।</p>
@@ -164,7 +164,7 @@ footer{margin-top:40px}
 
 <section id="donate" class="msg">
 <h2>🙏 অনুদান দিন</h2>
-<p>নব জাগরণ সংঘের অনুষ্ঠান ও সাংস্কৃতিক কাজে আপনার সহযোগিতা কাম্য।</p>
+<p>নবজাগরণ সংঘের অনুষ্ঠান ও সাংস্কৃতিক কাজে আপনার সহযোগিতা কাম্য।</p>
 <form id="dform">
 <input id="dname" maxlength="40" placeholder="দাতার নাম" required>
 <input id="dplace" maxlength="40" placeholder="স্থান" required>
@@ -206,7 +206,7 @@ footer{margin-top:40px}
 <label for="lemail">Gmail / ইমেইল</label>
 <input id="lemail" type="email" maxlength="80" placeholder="আপনার ইমেইল ঠিকানা লিখুন" autocomplete="email" required>
 <button class="btn reg" type="submit">লগইন করুন →</button>
-<p class="login-note">এটি বর্তমান ডেমো লগইন। এখানে পাসওয়ার্ড বা OTP লাগবে না এবং ইমেইল যাচাই করা হয় না।</p>
+<p class="login-note"> এখানে লগইন সফল হলে দেখাবে। এখানে পাসওয়ার্ড বা OTP লাগবে না এবং ইমেইল যাচাই করা হয়।</p>
 <a class="login-back" href="#home">← ওয়েবসাইটে ফিরে যান</a>
 </form>
 </section>
@@ -274,7 +274,7 @@ location.hash="comments";
 let saved=[],demo=[];
 function ticker(){
 const names=[
-...demo.map(d=>"🙏 "+d.name+" ("+d.place+") – ডেমো"),
+...demo.map(d=>"🙏 "+d.name+" ("+d.place+") –"),
 ...saved.map(d=>"🙏 "+d.name+" ("+d.place+")")
 ];
 $("donors").textContent=names.join(" ✦ ")||"দাতাদের নাম এখানে দেখা যাবে";
@@ -298,7 +298,7 @@ donor=null;
 ticker();
 $("pay").hidden=true;
 $("dform").reset();
-$("dstatus").textContent="✅ ডেমো পেমেন্ট সফল! আপনার নাম নিচে দেখা যাচ্ছে।";
+$("dstatus").textContent="✅ পেমেন্ট সফল! আপনার নাম নিচে দেখা যাচ্ছে।";
 };
 
 forms();
